@@ -53,7 +53,7 @@ async function get_filtered_results(text) {
     return data;
 }
 
-//Query to fetch results by sematic searching
+//Query to fetch results by semantic searching
 async function get_semantic_results(text) {
     let data = await client.graphql
         .get()

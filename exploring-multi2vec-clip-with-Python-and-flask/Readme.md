@@ -1,6 +1,6 @@
 This is an example created using the weaviate [multi2-vec-clip](https://weaviate.io/developers/weaviate/v1.11.0/retriever-vectorizer-modules/multi2vec-clip.html) module and the weaviate-python client.
 
-NOTE: A similar example which makes us of [multi2-vec-clip](https://weaviate.io/developers/weaviate/v1.11.0/retriever-vectorizer-modules/multi2vec-clip.html) already exists in [here](https://github.com/semi-technologies/weaviate-examples/tree/main/clip-multi-modal-text-image-search). I have referred to that example and created this example for those comfortable in python and flask than shell scripting or React. I am very thankful to the contributors who made that example. In this example, user will have an option to search with a text query or an image query. Also, the results can be image or text depending on the embedding similarity of query and result.
+NOTE: A similar example which makes use of [multi2-vec-clip](https://weaviate.io/developers/weaviate/v1.11.0/retriever-vectorizer-modules/multi2vec-clip.html) already exists in [here](https://github.com/semi-technologies/weaviate-examples/tree/main/clip-multi-modal-text-image-search). I have referred to that example and created this example for those comfortable in python and flask than shell scripting or React. I am very thankful to the contributors who made that example. In this example, user will have an option to search with a text query or an image query. Also, the results can be image or text depending on the embedding similarity of query and result.
 
 This example has a flask based interface where a user can give an image or text as a query and the top 3 images that are similar to the given image or text are returned to the user. (The number of results needed can be altered. You can even fetch only the result with the highest similarity)
 
@@ -11,7 +11,7 @@ To run the python codes, use the requirements.txt file to setup your environment
 
 After spinning up weaviate and getting the environment ready, follow the below steps:<br>
 1. To add data to weaviate, run "python .\data.py" (command for windows) <br>
-2. To test if everything is workin, run "python .\terminal_test.py" <br>
+2. To test if everything is working, run "python .\terminal_test.py" <br>
 3. Now, run "python .\upload.py" to start the flask server and use the frontend.
 
 Below are screenshots of the results obtained on image and text queries:

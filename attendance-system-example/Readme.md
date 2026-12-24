@@ -15,13 +15,13 @@ uses its image2vec-neural module to classify each of those and give a label(name
 (We can also use our own vectorizer, like in the student_own_add.py file)<br>
 We then simply mark the returned names as present and rest as absent in our dataframe and save to a csv file.<br><br>
 
-Why is is not costly like other systems ?<br>
+Why is it not costly like other systems ?<br>
 Because the softwares that we use to make this system are all open source (meaning, you can use and alter them as you want), and also we only need a PC and a camera (any camera is fine) to make this work, it is very easy to set this up in schools and colleges.
 <br><br>
 
 How to use this code?<br>
 1. In the students directory, make directories by name of each student.<br>
-2. In those individual student directories, add some images of the corressponding student.<br>
+2. In those individual student directories, add some images of the corresponding student.<br>
 3. Setup your environment using the requirements.txt file.
 4. Spin up your weaviate instance by using the docker-compose.yml file.<br>
 5. Run the student_add.py file to load the students images to weaviate. If you want your own vectors, use the 

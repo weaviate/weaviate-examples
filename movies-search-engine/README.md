@@ -1,14 +1,14 @@
 # Movie Search Engine
  
 The Dataset used for this example can be found here: https://www.kaggle.com/datasets/yashgupta24/48000-movies-dataset \
-It is data of over 48,000+ movies scraped from IMBD website.
+It is data of over 48,000+ movies scraped from the IMDb website.
 
 This is a demo example to show how to make a search engine for movies using weaviate. \
 The functionalities of weaviate that it covers are:-
 1. How to add schema and load data into weaviate
-2. How to perform semantic search using weaviate. We can search for a sentence and then we can fetch movies having similar plots. more details can be found [here](https://weaviate.io/developers/weaviate/current/tutorials/how-to-perform-a-semantic-search.html#explore-graphql-function)
-3. How to filter search using weaviate. We can search for movie by specifying which text should be in movies title,description,actors etc. more details can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/filters.html)
-4. Retrive results in a sorted manner. more details can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/get.html#cost-of-sorting--architecture)
+2. How to perform semantic search using weaviate. We can search for a sentence and then we can fetch movies having similar plots. More details can be found [here](https://weaviate.io/developers/weaviate/current/tutorials/how-to-perform-a-semantic-search.html#explore-graphql-function)
+3. How to filter search using weaviate. We can search for movie by specifying which text should be in movies title,description,actors etc. More details can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/filters.html)
+4. Retrieve results in a sorted manner. More details can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/get.html#cost-of-sorting--architecture)
 5. Recommend movies by comparing the similarity of two objects. 
 
 This example uses HTML,CSS,Js for frontend and NodeJs for the backend. 
@@ -91,7 +91,7 @@ client.graphql
         })
 ```
 
-2. Query to fetch results by sematic searching:- This query uses the nearText filter of the Get query of weaviate. It allows us to perform semantic searching on the data objects. More info about nearText filter can be found [here](https://weaviate.io/developers/weaviate/current/tutorials/how-to-perform-a-semantic-search.html#neartext-filter)
+2. Query to fetch results by semantic searching:- This query uses the nearText filter of the Get query of weaviate. It allows us to perform semantic searching on the data objects. More info about nearText filter can be found [here](https://weaviate.io/developers/weaviate/current/tutorials/how-to-perform-a-semantic-search.html#neartext-filter)
 ```js
 client.graphql
         .get()
@@ -152,7 +152,7 @@ client.graphql
         })
 ```
 
-5. Query to fetch recommended movies:- This query fetches the data objects that are closest to the given object. It uses the nearObject filter which requires specifying the object's id or beacon in the argument. For this demo we have passed the movie id of a paricular movie to fetch similar movies. More information on nearObject filter can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/filters.html#nearobject-vector-search-argument)
+5. Query to fetch recommended movies:- This query fetches the data objects that are closest to the given object. It uses the nearObject filter which requires specifying the object's id or beacon in the argument. For this demo we have passed the movie id of a particular movie to fetch similar movies. More information on nearObject filter can be found [here](https://weaviate.io/developers/weaviate/current/graphql-references/filters.html#nearobject-vector-search-argument)
 ```js
 client.graphql
         .get()
